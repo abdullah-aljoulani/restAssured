@@ -22,6 +22,7 @@ public class ApiTest {
                 .get("?q=Lord+of+the+Rings")
                 .then()
                 .statusCode(200)
+
                 .body("docs[0].title",equalTo("The Lord of the Rings"));
     }
 }
